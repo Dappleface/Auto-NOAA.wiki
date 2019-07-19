@@ -3,6 +3,9 @@ Welcome to the Auto-NOAA wiki!
 # I Have No idea what i'm doing!
 I plan on documenting it so I know when, where, why, and how I went Wrong
 
+# Sources and Resources
+Wikipedia, Specific articles will be linked, nothing fancy though. Most of this documentation is for myself to look back and keep track of my own understanding of how stuff works
+
 # Goals?
 
 ## Images From Satellites
