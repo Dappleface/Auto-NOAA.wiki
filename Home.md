@@ -3,7 +3,7 @@ Welcome to the Auto-NOAA wiki!
 # I Have No idea what i'm doing!
 I plan on documenting it so I know when, where, why, and how I went Wrong
 
-#Goals?
+# Goals?
 
 ## Images From Satellites
 ### Duh
