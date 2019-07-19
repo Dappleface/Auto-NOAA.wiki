@@ -4,6 +4,7 @@ Welcome to the Auto-NOAA wiki!
 I plan on documenting it so I know when, where, why, and how I went Wrong
 
 #Goals?
+
 ## Images From Satellites
 ### Duh
 
