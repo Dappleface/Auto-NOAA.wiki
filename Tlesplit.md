@@ -1,0 +1,1 @@
+tle split takes a string and then it outputs epoch and inclination for the moment, more to come?
